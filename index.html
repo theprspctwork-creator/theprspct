@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE PRSPCT – Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="logo-wrap">
+        <img src="logo.png" alt="THE PRSPCT logo" class="logo" />
+        <div class="logo-text">
+          <span class="brand">THE PRSPCT</span>
+          <span class="tagline" data-i18n="tagline">Science-based innovation studio</span>
+        </div>
+      </div>
+      <div class="header-right">
+        <nav class="nav">
+          <a href="#hero" data-i18n="nav_home">Home</a>
+          <a href="#projects" data-i18n="nav_projects">Projects</a>
+          <a href="#contact" data-i18n="nav_contact">Contact</a>
+        </nav>
+        <select id="languageSwitcher" class="lang-select">
+          <option value="th">ไทย</option>
+          <option value="en" selected>English</option>
+          <option value="id">Bahasa Indonesia</option>
+          <option value="ms">Bahasa Melayu</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="es">Español</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-left">
+          <h1 data-i18n="hero_title">Portfolio of Science & Design Projects</h1>
+          <p class="hero-sub" data-i18n="hero_sub">
+            Turning chemistry and engineering into real-world products.
+          </p>
+          <div class="hero-meta">
+            <span data-i18n="hero_role">Innovation, product strategy & research</span>
+            <span>•</span>
+            <span data-i18n="hero_location">Based in Thailand, working globally</span>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-card">
+            <h2 data-i18n="hero_focus">Focus Topics</h2>
+            <ul>
+              <li data-i18n="hero_focus_1">Sustainable materials & packaging</li>
+              <li data-i18n="hero_focus_2">Nanotechnology & smart coatings</li>
+              <li data-i18n="hero_focus_3">Engineering & industry 4.0 solutions</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-head">
+          <h2 data-i18n="projects_title">Selected Projects</h2>
+          <p data-i18n="projects_sub">Click to open each project as a PDF.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <div class="card-tag">PACKTURE</div>
+            <h3>PACKTURE – Protection Wrap Film</h3>
+            <p data-i18n="proj_packture_desc">
+              Bio-based protective wrap film that combines impact, moisture and microbial protection while being environmentally friendly.
+            </p>
+            <div class="card-meta">
+              <span data-i18n="proj_packture_tags">Bioplastic • Packaging • Sustainability</span>
+            </div>
+            <a href="PACKTURE.pdf" class="btn" target="_blank" data-i18n="btn_view_pdf">View project PDF</a>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">NANOTITANZ</div>
+            <h3>NANOTITANZ – Water & Stain Repellent Spray</h3>
+            <p data-i18n="proj_nanotitanz_desc">
+              Nanotechnology-based spray that protects shoes and textiles with waterproof, anti-stain and antibacterial properties.
+            </p>
+            <div class="card-meta">
+              <span data-i18n="proj_nanotitanz_tags">Nanotech • Footwear care • Green chemistry</span>
+            </div>
+            <a href="NANOTITANZ.pdf" class="btn" target="_blank" data-i18n="btn_view_pdf">View project PDF</a>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">TRACKTUBES</div>
+            <h3>TRACKTUBES – Pipe Leakage Detection System</h3>
+            <p data-i18n="proj_tracktubes_desc">
+              Integrated sensor & robotic system for precise industrial pipeline leakage detection and maintenance optimization.
+            </p>
+            <div class="card-meta">
+              <span data-i18n="proj_tracktubes_tags">IoT • Robotics • Industrial solution</span>
+            </div>
+            <a href="TRACKTUBES.pdf" class="btn" target="_blank" data-i18n="btn_view_pdf">View project PDF</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-split">
+        <div>
+          <h2 data-i18n="contact_title">Let’s work together</h2>
+          <p data-i18n="contact_text">
+            Looking for a collaborator for scientific product development, innovation consulting or pitch decks? Reach out anytime.
+          </p>
+        </div>
+        <div class="contact-box">
+          <span class="contact-label">Email</span>
+          <a href="mailto:theprspct.work@gmail.com" class="contact-email">theprspct.work@gmail.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> THE PRSPCT</span>
+      <span class="dot">•</span>
+      <span data-i18n="footer_rights">All rights reserved.</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
